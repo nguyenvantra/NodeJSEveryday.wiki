@@ -1,1 +1,1 @@
-A modules encapsulates related code into a single unit of code. When creating a module, this can exist independently, do not affect other source code
+A modules encapsulates related code into a single unit of code. When creating a module, this can exist independently, do not affect other source code, reuse code.
