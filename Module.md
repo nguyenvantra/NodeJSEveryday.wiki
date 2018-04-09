@@ -5,7 +5,7 @@ NodeJS include three types of modules:
 * Local Modules
 * Third Party Modules
 
-The following table lists some of the important core modules in Node.js.
+The following table lists some of the important [core modules in Node.js](https://nodejs.org/api/).
 
 | Core Module | Description |
 | ------------- | ------------- |
