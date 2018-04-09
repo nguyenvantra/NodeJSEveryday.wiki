@@ -1,1 +1,1 @@
-Hello
+A modules encapsulates related code into a single unit of code. When creating a module, this can 
