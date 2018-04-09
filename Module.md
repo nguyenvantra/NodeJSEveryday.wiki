@@ -4,3 +4,13 @@ NodeJS include three types of modules:
 * Core Modules
 * Local Modules
 * Third Party Modules
+
+The following table lists some of the important core modules in Node.js.
+
+| Core Module | Description |
+| ------------- | ------------- |
+| [http](https://nodejs.org/api/http.html)  | http module includes classes, methods and events to create Node.js http server. |
+| [url](https://nodejs.org/api/url.html) | url module includes methods for URL resolution and parsing. |
+| [path](https://nodejs.org/api/path.html) | path module includes methods to deal with file paths. |
+| [fs](https://nodejs.org/api/fs.html) | fs module includes classes, methods, and events to work with file I/O. |
+| [util](https://nodejs.org/api/util.html) | util module includes utility functions useful for programmers. |
