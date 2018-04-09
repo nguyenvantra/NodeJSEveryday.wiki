@@ -9,17 +9,14 @@ First, before you start writing the first NodeJS program, you need to set up env
 #### Step for setting up environment for linux
 
 * Step 1: You should update all operating system packages
-    ```
-    sudo apt-get update
-    ```
+
+    ```sudo apt-get update```
 * Step 2: Install NodeJS
-    ```
-    sudo apt-get install nodejs
-    ```
+
+    ```sudo apt-get install nodejs```
 * Step 3: Install NPM(Node Package Manager)
-    ```
-    sudo apt-get install npm
-    ```
+
+    ```sudo apt-get install npm```
 
 #### Check install success
 ```
