@@ -17,15 +17,4 @@ The following table lists some of the important [core modules in Node.js](https:
 
 #### Exporting a Module
 
-I have a example, i create a file with name is ```greetings.js``` and it contains the following two functions:
-```javascript
-// greetings.js
-sayHelloInEnglish = function() {
-  return "Hello";
-};
-
-sayHelloInSpanish = function() {
-  return "Hola";
-};
-```
 #### Importing a Module
